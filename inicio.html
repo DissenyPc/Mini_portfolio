@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Portfolio - Jaime Sánchez Chirivella</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="inicio" class="hero">
+    <h1>¡Hola! Soy Jaime Sánchez Chirivella</h1>
+    <h2>Diseñador Gráfico & Web | Aprendiendo Frontend</h2>
+    <a href="#portfolio" class="btn">Ver mis proyectos</a>
+  </section>
+
+  <!-- Filtros -->
+  <section id="portfolio" class="portfolio">
+    <h2>Mis Proyectos</h2>
+    <div class="filters">
+      <button data-filter="all" class="active">Todos</button>
+      <button data-filter="design">Diseño Gráfico</button>
+      <button data-filter="web">WordPress</button>
+      <button data-filter="frontend">Desarrollo Web</button>
+    </div>
+
+    <!-- Grid de tarjetas -->
+    <div class="cards">
+      <!-- Diseño Gráfico -->
+      <div class="card design">
+        <img src="imagenes/Escudo SD taza.jpg" alt="Escudo Falla Sevilla-Denia">
+        <h3>Escudo Falla Sevilla-Denia</h3>
+        <p>Modernización del logo de la falla a formato vectorial.</p>
+        <a href="https://dissenypc.es/escudo-falla-sevilla-denia/" target="_blank" class="btn">Ver proyecto</a>
+      </div>
+
+      <div class="card design">
+        <img src="imagenes/mockup mujer nadando.jpg" alt="Mujer nadando en asfalto">
+        <h3>Mujer Nadando en Asfalto</h3>
+        <p>Fotomontaje creativo que fusiona agua y carretera.</p>
+        <a href="https://dissenypc.es/mujer-nandando-en-asfalto/" target="_blank" class="btn">Ver proyecto</a>
+      </div>
+
+      <div class="card design">
+        <img src="imagenes/mockup centenario.png" alt="Logo Centenario Sevilla-Denia">
+        <h3>Logo Centenario Sevilla-Denia</h3>
+        <p>Creación de logo conmemorativo vectorial para la falla.</p>
+        <a href="https://dissenypc.es/logo-centenario/" target="_blank" class="btn">Ver proyecto</a>
+      </div>
+
+      <!-- Web WordPress -->
+      <div class="card web">
+        <img src="imagenes/mockup mariacorrales.jpg" alt="Tienda online Mariacorrales">
+        <h3>Tienda Online Mariacorrales</h3>
+        <p>Diseño y desarrollo de tienda online en WordPress.</p>
+        <a href="https://dissenypc.es/tienda-online-mariacorrales" target="_blank" class="btn">Ver proyecto</a>
+      </div>
+
+      <div class="card web">
+        <img src="imagenes/mockup ruanosa.jpg" alt="Web corporativa Ruanosa">
+        <h3>Web Corporativa Ruanosa</h3>
+        <p>Desarrollo de web corporativa con WordPress.</p>
+        <a href="https://dissenypc.es/ruanosa" target="_blank" class="btn">Ver proyecto</a>
+      </div>
+
+      <div class="card web">
+        <img src="imagenes/lucia mockup.jpg" alt="Web corporativa Lucia Rozalen">
+        <h3>Web Despacho Lucia Rozalen</h3>
+        <p>Diseño y desarrollo de la web personal de la artista.</p>
+        <a href="https://dissenypc.es/lucia-rozalen" target="_blank" class="btn">Ver proyecto</a>
+      </div>
+
+      <!-- Frontend Projects -->
+      <div class="card frontend">
+        <img src="imagenes/ticketpro pc.jpg" alt="Proyectos php ticketpro">
+        <h3>Proyectos PHP TicketPro</h3>
+        <p>Proyeco final grado en proceso </p>
+        <a href="https://github.com/DissenyPc/tictecpro" target="_blank" class="btn disabled">Ver proyecto</a>
+      </div>
+    
+
+     <div class="card frontend">
+        <img src="imagenes/mini-portfolio pc.jpg" alt="Portfolio de Jaime Sanchez Chirivella">
+        <h3>Mini-protfolio en JavaScript</h3>
+        <p>La web en la que nos encontramos</p>
+        <a href="https://github.com/DissenyPc/tictecpro" target="_blank" class="btn disabled">Ver proyecto</a>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Sobre mí -->
+  <section id="sobremi" class="about">
+    <h2>Sobre mí</h2>
+    <p>Soy diseñador gráfico y web en Valencia. Tengo experiencia en branding y desarrollo de páginas con WordPress. Actualmente curso DAW para ampliar mi perfil hacia frontend y full stack.</p>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="contact">
+    <h2>Contacto</h2>
+    <p>Email: <a href="mailto:mekwen10@hotmail.es">mekwen10@hotmail.es</a></p>
+    <p><a href="www.linkedin.com/in/jaime-sanchez-chirivella-541542188" target="_blank">LinkedIn</a> | <a href="https://github.com/DissenyPc" target="_blank">GitHub</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Jaime Sánchez Chirivella - Mini Portfolio</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
